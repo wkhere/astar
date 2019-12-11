@@ -1,0 +1,8 @@
+go test -bench=. -benchmem .
+goos: linux
+goarch: amd64
+pkg: github.com/wkhere/astar
+BenchmarkGeo-4      	  163527	      7014 ns/op	    1744 B/op	      26 allocs/op
+BenchmarkOpenQS-4   	 1000000	      1037 ns/op	     640 B/op	       9 allocs/op
+PASS
+ok  	github.com/wkhere/astar	2.272s
