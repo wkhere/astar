@@ -1,0 +1,7 @@
+go test -bench=. -benchmem .
+goos: linux
+goarch: amd64
+pkg: github.com/wkhere/astar
+cpu: Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz
+BenchmarkGeo-4      	  144356	      7427 ns/op	    1744 B/op	      26 allocs/op
+BenchmarkOpenQS-4   	 1069288	      1165 ns/op	     640 B/op	       9 allocs/op
